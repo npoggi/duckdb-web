@@ -36,8 +36,8 @@ docs:
 
 extension_star_count: 278
 extension_star_count_pretty: 278
-extension_download_count: 950
-extension_download_count_pretty: 950
+extension_download_count: 975
+extension_download_count_pretty: 975
 image: '/images/community_extensions/social_preview/preview_community_extension_waddle.png'
 layout: community_extension_doc
 ---

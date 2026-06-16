@@ -26,9 +26,9 @@ docs:
   extended_description: >
     Adds support for `decimal_div` and `decimal_avg`
 
-extension_star_count: 2
-extension_star_count_pretty: 2
-extension_download_count: 1437
+extension_star_count: 3
+extension_star_count_pretty: 3
+extension_download_count: 1418
 extension_download_count_pretty: 1.4k
 image: '/images/community_extensions/social_preview/preview_community_extension_decimal_arithmetic.png'
 layout: community_extension_doc
